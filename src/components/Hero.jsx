@@ -20,7 +20,6 @@ export default function Hero() {
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left w-full">
         <div className="max-w-2xl text-white">
           
-          {/* Accent Welcome Subheading */}
           <span className="inline-block text-accent font-extrabold uppercase tracking-widest text-xs sm:text-sm bg-primary/25 border border-primary/45 px-3 py-1.5 rounded-full mb-6 animate-fade-in-up">
             ✨ Welcome to Culinary Perfection
           </span>
